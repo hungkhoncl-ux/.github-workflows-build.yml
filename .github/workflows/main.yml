@@ -1,0 +1,12 @@
+name: Run on macOS
+on: [push, workflow_dispatch]
+
+jobs:
+  macos-job:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check macOS
+        run: |
+          sw_vers
+          uname -m
